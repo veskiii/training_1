@@ -54,3 +54,6 @@
     Commit&Push
   	
     Mamy konflikt
+
+
+   Zmiana readme
